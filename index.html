@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Kamal Graphics | Professional Design Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide-react/0.263.1/lucide-react.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .bg-navy { background-color: #0a192f; }
+        .text-navy { color: #0a192f; }
+        .bg-yellow-accent { background-color: #ffdd00; }
+        .text-yellow-accent { color: #ffdd00; }
+        .border-yellow-accent { border-color: #ffdd00; }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(10, 25, 47, 0.85), rgba(10, 25, 47, 0.95)), 
+                        url('https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-blur {
+            backdrop-filter: blur(10px);
+            background-color: rgba(10, 25, 47, 0.8);
+        }
+
+        .portfolio-card:hover .overlay {
+            opacity: 1;
+        }
+
+        .transition-standard {
+            transition: all 0.3s ease;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a192f;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ffdd00;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 nav-blur border-b border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-yellow-accent font-bold text-2xl tracking-tighter">AL-KAMAL <span class="text-white">GRAPHICS</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-white hover:text-yellow-accent px-3 py-2 text-sm font-medium transition-standard">Home</a>
+                        <a href="#about" class="text-white hover:text-yellow-accent px-3 py-2 text-sm font-medium transition-standard">About</a>
+                        <a href="#portfolio" class="text-white hover:text-yellow-accent px-3 py-2 text-sm font-medium transition-standard">Portfolio</a>
+                        <a href="#services" class="text-white hover:text-yellow-accent px-3 py-2 text-sm font-medium transition-standard">Services</a>
+                        <a href="#contact" class="bg-yellow-accent text-navy px-5 py-2 rounded-full text-sm font-bold hover:scale-105 transition-standard">Hire Me</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center overflow-hidden bg-navy">
+        <div class="absolute inset-0 z-0 opacity-40">
+            <!-- Background Image Integration -->
+            <img src="Use_the_attached_image_as_the_base_image_keep_the__delpmaspu.jpg" alt="Hero Background" class="w-full h-full object-cover">
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-5xl md:text-7xl font-bold text-white leading-tight mb-6">
+                    Al-Kamal <span class="text-yellow-accent">Graphics</span>
+                </h1>
+                <p class="text-xl text-gray-300 mb-8 max-w-lg mx-auto md:mx-0">
+                    Creative & Professional Graphic Design Solutions tailored to elevate your brand identity.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#portfolio" class="bg-yellow-accent text-navy px-8 py-4 rounded-lg font-bold text-lg hover:shadow-[0_0_20px_rgba(255,221,0,0.4)] transition-standard flex items-center justify-center">
+                        View Portfolio
+                    </a>
+                    <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-navy transition-standard flex items-center justify-center">
+                        Get a Quote
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <!-- Main Focus Image -->
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-yellow-accent opacity-25 rounded-2xl blur group-hover:opacity-50 transition-standard"></div>
+                    <img src="Use_the_attached_image_as_the_base_image_keep_the__delpmaspu.jpg" 
+                         alt="Al-Kamal Graphics Work" 
+                         class="relative rounded-2xl shadow-2xl w-full max-w-md border-4 border-navy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2">
+                    <h2 class="text-navy text-4xl font-bold mb-6">Elevating Brands Through <span class="text-yellow-600">Visual Excellence</span></h2>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        At Al-Kamal Graphics, we blend creativity with technical precision. With years of experience in digital artistry, we specialize in creating visual assets that don't just look good but perform for your business.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-yellow-accent">
+                            <h4 class="font-bold text-navy">500+</h4>
+                            <p class="text-sm text-gray-500">Projects Completed</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-yellow-accent">
+                            <h4 class="font-bold text-navy">100%</h4>
+                            <p class="text-sm text-gray-500">Client Satisfaction</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="font-bold text-navy">Expertise In:</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-4 py-2 bg-navy text-white rounded-full text-sm">Adobe Photoshop</span>
+                            <span class="px-4 py-2 bg-navy text-white rounded-full text-sm">Adobe Illustrator</span>
+                            <span class="px-4 py-2 bg-navy text-white rounded-full text-sm">Canva Pro</span>
+                            <span class="px-4 py-2 bg-navy text-white rounded-full text-sm">Branding</span>
+                            <span class="px-4 py-2 bg-navy text-white rounded-full text-sm">UI/UX Layouts</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="space-y-4 pt-12">
+                        <img src="https://images.unsplash.com/photo-1572044162444-ad60f128bde2?auto=format&fit=crop&q=80&w=400" class="rounded-xl shadow-lg" alt="Design Tool">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&q=80&w=400" class="rounded-xl shadow-lg" alt="Branding">
+                    </div>
+                    <div class="space-y-4">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&q=80&w=400" class="rounded-xl shadow-lg" alt="Logo Work">
+                        <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&q=80&w=400" class="rounded-xl shadow-lg" alt="Social Media">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 bg-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+            <h2 class="text-white text-4xl font-bold mb-4">Our Creative <span class="text-yellow-accent">Gallery</span></h2>
+            <div class="flex flex-wrap justify-center gap-4 mt-8">
+                <button class="px-6 py-2 bg-yellow-accent text-navy rounded-full font-bold">All</button>
+                <button class="px-6 py-2 border border-gray-600 text-white rounded-full hover:border-yellow-accent transition-standard">Logos</button>
+                <button class="px-6 py-2 border border-gray-600 text-white rounded-full hover:border-yellow-accent transition-standard">Social Media</button>
+                <button class="px-6 py-2 border border-gray-600 text-white rounded-full hover:border-yellow-accent transition-standard">Thumbnails</button>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-card relative overflow-hidden rounded-xl group h-80">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600" alt="Work" class="w-full h-full object-cover transition-standard group-hover:scale-110">
+                    <div class="overlay absolute inset-0 bg-navy bg-opacity-80 flex items-center justify-center opacity-0 transition-standard p-6 text-center">
+                        <div>
+                            <h3 class="text-white text-xl font-bold">Modern Brand Identity</h3>
+                            <p class="text-yellow-accent text-sm mt-2">Logos & Branding</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-card relative overflow-hidden rounded-xl group h-80">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=600" alt="Work" class="w-full h-full object-cover transition-standard group-hover:scale-110">
+                    <div class="overlay absolute inset-0 bg-navy bg-opacity-80 flex items-center justify-center opacity-0 transition-standard p-6 text-center">
+                        <div>
+                            <h3 class="text-white text-xl font-bold">YouTube Marketing Kit</h3>
+                            <p class="text-yellow-accent text-sm mt-2">Thumbnails</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-card relative overflow-hidden rounded-xl group h-80">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=600" alt="Work" class="w-full h-full object-cover transition-standard group-hover:scale-110">
+                    <div class="overlay absolute inset-0 bg-navy bg-opacity-80 flex items-center justify-center opacity-0 transition-standard p-6 text-center">
+                        <div>
+                            <h3 class="text-white text-xl font-bold">Social Engagement Post</h3>
+                            <p class="text-yellow-accent text-sm mt-2">Social Media</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-navy text-4xl font-bold">Premium <span class="text-yellow-600">Services</span></h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">We offer a wide range of design services to help you stand out in the crowded digital marketplace.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-standard border-b-4 border-transparent hover:border-yellow-accent">
+                    <div class="w-14 h-14 bg-navy text-yellow-accent rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.828 2.828a2 2 0 010 2.828l-8.486 8.486L5 19l1.414-1.414 7.071-7.071z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-4">Logo Design</h3>
+                    <p class="text-gray-500 text-sm">Crafting unique, memorable logos that define your brand essence.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-standard border-b-4 border-transparent hover:border-yellow-accent">
+                    <div class="w-14 h-14 bg-navy text-yellow-accent rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-4">Social Media Post</h3>
+                    <p class="text-gray-500 text-sm">High-conversion graphics for Instagram, Facebook, and LinkedIn.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-standard border-b-4 border-transparent hover:border-yellow-accent">
+                    <div class="w-14 h-14 bg-navy text-yellow-accent rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-4">YT Thumbnails</h3>
+                    <p class="text-gray-500 text-sm">Eye-catching thumbnails designed to maximize your Click-Through Rate (CTR).</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-standard border-b-4 border-transparent hover:border-yellow-accent">
+                    <div class="w-14 h-14 bg-navy text-yellow-accent rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-4">Brand Identity</h3>
+                    <p class="text-gray-500 text-sm">Full identity kits including stationery, patterns, and color guidelines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-navy text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-center text-4xl font-bold mb-16 italic">What Our <span class="text-yellow-accent">Clients Say</span></h2>
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="flex-1 bg-white bg-opacity-5 p-8 rounded-2xl border border-gray-700">
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">"Al-Kamal Graphics transformed our online presence. The new brand identity is professional, modern, and exactly what we needed to scale."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-yellow-accent rounded-full mr-4"></div>
+                        <div>
+                            <h5 class="font-bold">Sarah Ahmed</h5>
+                            <p class="text-xs text-yellow-accent">Startup Founder</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 bg-white bg-opacity-5 p-8 rounded-2xl border border-gray-700">
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">"Best YouTube thumbnail designer I've worked with! My views increased by 40% after using their designs."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-yellow-accent rounded-full mr-4"></div>
+                        <div>
+                            <h5 class="font-bold">Usman Khan</h5>
+                            <p class="text-xs text-yellow-accent">Content Creator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <div class="lg:w-1/3">
+                    <h2 class="text-navy text-4xl font-bold mb-6">Let's Create <span class="text-yellow-600">Something Great</span></h2>
+                    <p class="text-gray-600 mb-8 text-lg">Ready to start your project? Get in touch with us today for a free consultation.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-navy">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-400">Email Us</p>
+                                <p class="font-bold text-navy">contact@alkamal.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4">
+                            <a href="https://wa.me/923000000000" class="flex items-center gap-4 group">
+                                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white group-hover:scale-110 transition-standard">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.675 1.438 5.662 1.439h.005c6.554 0 11.89-5.335 11.893-11.892a11.826 11.826 0 00-3.48-8.413z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400">WhatsApp</p>
+                                    <p class="font-bold text-navy">Chat Now</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-2/3 bg-gray-50 p-8 rounded-3xl">
+                    <form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="col-span-1">
+                            <label class="block text-sm font-bold text-navy mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-yellow-accent focus:ring-2 focus:ring-yellow-accent outline-none transition-standard" placeholder="Your Full Name">
+                        </div>
+                        <div class="col-span-1">
+                            <label class="block text-sm font-bold text-navy mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-yellow-accent focus:ring-2 focus:ring-yellow-accent outline-none transition-standard" placeholder="your@email.com">
+                        </div>
+                        <div class="col-span-2">
+                            <label class="block text-sm font-bold text-navy mb-2">Project Type</label>
+                            <select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-yellow-accent focus:ring-2 focus:ring-yellow-accent outline-none transition-standard">
+                                <option>Logo Design</option>
+                                <option>Social Media Package</option>
+                                <option>YouTube Thumbnails</option>
+                                <option>Brand Identity</option>
+                            </select>
+                        </div>
+                        <div class="col-span-2">
+                            <label class="block text-sm font-bold text-navy mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-yellow-accent focus:ring-2 focus:ring-yellow-accent outline-none transition-standard" placeholder="Describe your project..."></textarea>
+                        </div>
+                        <div class="col-span-2">
+                            <button type="submit" class="w-full bg-navy text-yellow-accent py-4 rounded-xl font-bold text-lg hover:bg-opacity-90 transition-standard">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-yellow-accent font-bold text-3xl tracking-tighter">AL-KAMAL</span>
+                    <p class="text-gray-400 mt-6 max-w-sm">Turning your complex ideas into stunning visual realities. Quality design that speaks for your brand.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">Quick Links</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#about" class="hover:text-yellow-accent">Our Story</a></li>
+                        <li><a href="#portfolio" class="hover:text-yellow-accent">Work Gallery</a></li>
+                        <li><a href="#services" class="hover:text-yellow-accent">Services</a></li>
+                        <li><a href="#contact" class="hover:text-yellow-accent">Hire Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-widest">Social Connect</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center text-white hover:bg-yellow-accent hover:text-navy transition-standard">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center text-white hover:bg-yellow-accent hover:text-navy transition-standard">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.848 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs">
+                <p>&copy; 2024 Al-Kamal Graphics. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script for mobile menu
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        mobileMenuButton.addEventListener('click', () => {
+            // Mobile menu logic could be added here
+            // For now, it stays as a placeholder
+        });
+    </script>
+</body>
+</html>
